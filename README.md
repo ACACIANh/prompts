@@ -32,3 +32,25 @@
 ────────────        ────────────        ────────────
 빠르게 시도  →  결과 다듬기  →  반복·공유·자동화
 ```
+
+---
+
+## 사용법
+
+**Claude Code에서 참조**
+```
+@~/.claude/prompts/02-ropic-template.md
+```
+
+**새 기기 셋업 (한 번만)**
+```bash
+git clone https://github.com/ACACIANh/prompts ~/prompts
+ln -s ~/prompts ~/.claude/prompts
+```
+
+**템플릿 수정 후 동기화**
+```bash
+cd ~/prompts && git add . && git commit -m "update" && git push
+# 다른 기기에서
+git pull
+```
